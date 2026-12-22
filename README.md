@@ -1,7 +1,7 @@
 # SmartCare – Employee Support Assistant
 
 ## Project Overview
-SmartCare is a simple employee support application built to practise software testing across the frontend, backend APIs, and chatbot responses.
+SmartCare is a AI powered employee support application built for software testing across the frontend, backend APIs, and AI chatbot responses.
 
 ## Features
 - View employee details.
